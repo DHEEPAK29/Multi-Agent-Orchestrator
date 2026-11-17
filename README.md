@@ -44,8 +44,6 @@ can implement `VectorStore` or `GraphStore` can be dropped in.
 | Experiment tracking | Not started |
 | Observability | Not started |
 
-See `ROADMAP.md` for the full phased plan.
-
 ## Why this exists
 
 Most agent/RAG starter kits pick one vector DB, one graph DB, one LLM, and
